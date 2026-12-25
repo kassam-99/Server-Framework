@@ -106,6 +106,26 @@ The socket admin panel additionally speaks a tiny text protocol:
 - **Recent logs** — lists `Logs/` newest-first and tails the most recent file.
 - **Example client/server scripts** for TCP/UDP/HTTP/WebSocket/FTP under `Other/`.
 
+## Hardware
+
+Any Linux machine runs the control center, the web dashboard and the servers. Only the Bluetooth pages need a radio.
+
+![Linux host with a Bluetooth adapter and nearby BLE devices](docs/hardware_setup.png)
+
+### Parts
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%"><img src="docs/components/usb_bluetooth.jpg" width="250" alt="USB Bluetooth adapter"><br><b>USB Bluetooth adapter</b><br>For <code>Web/BlueWeb.py</code> and <code>Web/BluewebParseai.py</code>, if the host has no Bluetooth of its own</td>
+  </tr>
+</table>
+
+The photos show the type of part, not this exact build. Credits: [docs/CREDITS.md](docs/CREDITS.md).
+
+### Schematic
+
+![USB Bluetooth adapter on a Linux host](docs/schematic_adapter.svg)
+
 ## Quickstart
 
 ```bash
